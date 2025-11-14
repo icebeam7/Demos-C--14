@@ -1,0 +1,100 @@
+# .gitignore para .NET/C#, VS Code y macOS
+# Última actualización: 2025-11-15
+
+###############
+# macOS
+###############
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+###############
+# IDE/Editor
+###############
+# Visual Studio Code
+.vscode/
+.history/
+
+# Visual Studio (Windows/Mac)
+.vs/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+###############
+# Salidas de compilación / artefactos
+###############
+[Bb]in/
+[Oo]bj/
+out/
+[Ll]og/
+
+# Configuraciones comunes por plataforma de compilación
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Ww][Ii][Nn]32/
+
+# Configuraciones por sabor
+Debug/
+Release/
+
+###############
+# .NET / MSBuild
+###############
+# Archivos de usuario/IDE
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.cache
+
+# Paquetes/NuGet
+*.nupkg
+*.snupkg
+*.psmdcp
+# Archivos generados por NuGet/Restore
+*.nuget.props
+*.nuget.targets
+
+# Símbolos/depuración
+*.pdb
+*.mdb
+*.opendb
+
+###############
+# Herramientas y resultados
+###############
+TestResults/
+BenchmarkDotNet.Artifacts/
+artifacts/
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# dotCover
+*.dotCover
+
+# Registros
+*.log
+
+###############
+# Cobertura
+###############
+coverage.*
+*.coverage
+*.coveragexml
+
+###############
+# Variables de entorno (si se usan)
+###############
+.env
+.env.*
+
+# Fin
